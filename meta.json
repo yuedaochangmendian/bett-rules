@@ -1,0 +1,10 @@
+{
+  "source_repo": "appshubcc/bett-rules",
+  "source_ref": "sing",
+  "source_commit": "6c9e7c30591ae54331c892f4a1f5acdf1f5a36db",
+  "sets": "geolocation-!cn",
+  "sing_box_version": "1.14.4",
+  "generated_at": "2026-12-12T12:50:55Z",
+  "srs_bytes": 188353,
+  "json_bytes": 869214
+}
